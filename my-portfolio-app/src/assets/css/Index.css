@@ -77,34 +77,51 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .primary-button:hover { background: #674b13; color: white; transform: translateY(-2px); }
 .menu { margin: 24px 0 20px; }
 .menu ul { list-style: none; padding: 0; margin: 0; }
-.menu li { min-width: 0; border-bottom: 1px solid var(--line); }
+.menu li { min-width: 0; }
 .menu a {
     font-family: var(--font-family);
     position: relative; display: flex; align-items: center;
-    min-height: 44px; padding: 10px 4px;
+    min-height: 44px; padding: 10px 12px;
     color: var(--text-color); text-decoration: none;
     font-size: 15px; line-height: 1.4; font-weight: 500; letter-spacing: -0.2px;
-    border-radius: 6px 6px 0 0;
-    transition: color 200ms ease, background 200ms ease;
+    border-radius: 7px;
+    isolation: isolate;
+    transition: color 160ms ease;
 }
-.menu-label { transition: transform 200ms ease; }
 .menu a::after {
-    content: ''; position: absolute; bottom: -1px; left: 0; right: 0;
-    height: 2px; background: var(--primary-color);
-    transform: scaleX(0); transform-origin: left; transition: transform 240ms ease;
+    content: ''; position: absolute; inset: 2px 0; z-index: -1;
+    border-radius: inherit;
+    background: linear-gradient(100deg, var(--primary-color), transparent 95%);
+    opacity: 0;
+    transform: scaleX(.75);
+    transform-origin: left;
+    transition: opacity 180ms ease, transform 260ms cubic-bezier(.22, 1, .36, 1);
 }
-.menu a.active { color: var(--text-forte-color); }
-.menu a.active::after, .menu a:focus-visible::after { transform: scaleX(1); }
-.menu a:focus-visible {
-    outline: none; background: var(--accent-soft); color: var(--primary-color);
+.menu-arrow {
+    margin-left: auto;
+    color: var(--primary-color);
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: opacity 160ms ease, transform 240ms cubic-bezier(.22, 1, .36, 1);
 }
-@media (forced-colors: active) {
-    .menu a:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+.menu a.active::after { opacity: .07; transform: none; }
+.menu a:focus-visible .menu-arrow { opacity: 1; transform: none; }
+.menu a.active { color: var(--primary-color); }
+.menu a.active::before {
+    content: ''; position: absolute; left: 0; width: 3px; height: 18px;
+    border-radius: 3px; background: currentColor;
 }
 @media (hover: hover) and (pointer: fine) {
-    .menu a:hover { color: var(--primary-color); }
-    .menu a:hover .menu-label { transform: translateX(4px); }
-    .menu a:hover::after { transform: scaleX(1); }
+    .menu a:hover::after { opacity: .16; transform: none; }
+    .menu a:hover .menu-arrow { opacity: 1; transform: none; }
+    .menu a:not(.active):hover { color: var(--text-forte-color); }
+}
+.menu a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; background: transparent; }
+.menu a:not(.active):focus-visible { color: var(--text-forte-color); }
+.menu a.active:focus-visible::before { left: 5px; }
+@media (forced-colors: active) {
+    .menu a:focus-visible { outline-color: Highlight; }
+    .menu a.active { text-decoration: underline; }
 }
 .profile-footer { margin-top: auto; padding-top: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .profile-footer > span { font-size: 11px; color: var(--text-color); }
