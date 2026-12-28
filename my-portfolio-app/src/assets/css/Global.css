@@ -8,8 +8,8 @@
 }
 
 :root {
-    --font-family: Arial, Helvetica, sans-serif;
-    --font-family-heading: 'Open Sans', var(--font-family);
+    --font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+    --font-family-heading: 'Manrope', var(--font-family);
     --bs-font-sans-serif: var(--font-family);
     --body-color: #fff;
     --placeholder-color: #c0c0c0; 
