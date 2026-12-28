@@ -1,3 +1,4 @@
+import { profile } from './assets/data/profile';
 import { trackEvent } from './MyPortfolioApp/services/eventTrackingService';
 import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -15,6 +16,13 @@ const linkedIn = 'https://www.linkedin.com/in/anibal-ya%C3%B1ez-moraga-568b67113
 export const MyPortfolioApp = () => {
     const { t } = useTranslation();
     const { pathname } = useLocation();
+    const path = pathname.toLowerCase().replace(/\/+$/, '');
+    const canonical = 'https://ayanez.cl' + (['/experience', '/proyects'].includes(path) ? path : '/about');
+
+    useEffect(() => {
+        document.querySelector('meta[property="og:url"]').content = canonical;
+    }, [canonical]);
+
     // Recordar solo la última ruta evita duplicados en StrictMode y permite contar visitas de regreso.
     const lastPath = useRef(null);
 
@@ -32,6 +40,7 @@ export const MyPortfolioApp = () => {
 
     return (
         <div className="principal-container">
+            <link rel="canonical" href={canonical} />
             <aside className="left-panel">
                 <div className="profile-topline">
                     <div className="appearance-controls"><ToggleLanguage /><ToggleTheme /></div>
@@ -40,6 +49,7 @@ export const MyPortfolioApp = () => {
                     <h1 className="title">Anibal Yañez<span>.</span></h1>
                     <p className="profile-role">{t('profile.role')}</p>
                     <p className="text-description">{t('design.heroDescription')}</p>
+                    {profile.available && <p className="availability">{t('profile.available')}</p>}
                 </div>
                 <MenuBar />
                 <div className="profile-footer">

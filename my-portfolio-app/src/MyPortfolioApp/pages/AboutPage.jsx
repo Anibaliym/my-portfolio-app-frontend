@@ -10,9 +10,9 @@ export const AboutPage = () => {
     const isSpanish = i18n.resolvedLanguage === 'es';
     const resumeUrl = isSpanish ? resumeEs : resumeEn;
     const specialties = [
-        { icon: <Database size={22} />, title: '.NET / C#', text: t('design.backend') },
-        { icon: <Braces size={22} />, title: 'React', text: t('design.frontend') },
-        { icon: <Layers size={22} />, title: 'DDD / APIs', text: t('design.architecture') },
+        { icon: <Database size={22} />, title: t('design.backendTitle'), text: t('design.backend') },
+        { icon: <Braces size={22} />, title: t('design.frontendTitle'), text: t('design.frontend') },
+        { icon: <Layers size={22} />, title: t('design.architectureTitle'), text: t('design.architecture') },
     ];
     return (
         <section className="about-container page-enter">

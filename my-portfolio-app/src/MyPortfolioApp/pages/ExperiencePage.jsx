@@ -19,6 +19,7 @@ export const ExperiencePage = () => {
                     <CardExperience
                         key={experience.id}
                         {...experience}
+                        client={experience.client && `${t('experience.client')}: ${experience.client}`}
                         startMonthDate={t(`experience.entries.${experience.id}.startMonthDate`)}
                         endMonth={t(`experience.entries.${experience.id}.endMonth`)}
                         position={t(`experience.entries.${experience.id}.position`)}

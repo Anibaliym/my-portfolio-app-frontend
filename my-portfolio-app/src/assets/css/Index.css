@@ -67,6 +67,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .title { font-size: clamp(34px, 3.5vw, 46px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 300; white-space: nowrap; color: var(--name-color); margin: 0 0 24px; }
 .profile-role { font-size: 18px; color: var(--text-forte-color); font-weight: 500; margin-bottom: 16px; }
 .text-description { font-size: 16px; line-height: 1.75; max-width: 360px; margin-bottom: 28px; }
+.availability {
+    display: flex; align-items: center; gap: 9px; margin: 0;
+}
+.availability::before {
+    content: ''; flex: 0 0 7px; height: 7px;
+    border-radius: 50%; background: var(--success-color);
+}
 .primary-button {
     display: inline-flex; align-items: center; justify-content: center; gap: 12px;
     background: #80601c; color: white; border: 1px solid #80601c;

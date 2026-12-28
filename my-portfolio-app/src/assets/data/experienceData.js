@@ -4,7 +4,7 @@ export const experienceData = [
     "id": 1,
     "startYear": "2015",
     "endYear": "2016",
-    "company": "Dimension",
+    "company": "Dimensión",
     "technologies": [
       {
         "id": 1,
@@ -140,7 +140,7 @@ export const experienceData = [
     "id": 4,
     "startYear": "2020",
     "endYear": "2023",
-    "company": "Universidad Adolfo Ibañez",
+    "company": "Universidad Adolfo Ibáñez (UAI)",
     "technologies": [
       {
         "id": 1,
@@ -192,7 +192,7 @@ export const experienceData = [
     "id": 5,
     "startYear": "2023",
     "endYear": "2024",
-    "company": "Globe S.A",
+    "company": "Globe",
     "technologies": [
       {
         "id": 1,
@@ -236,7 +236,8 @@ export const experienceData = [
     "id": 6,
     "startYear": "2024",
     "endYear": "",
-    "company": "Kabeli - Banco ITAU",
+    "company": "Kabeli",
+    "client": "Banco Itaú",
     "technologies": [
       {
         "id": 1,
