@@ -63,8 +63,8 @@
     "experience": {
         "entries": {
         "1": {
-            "startMonthDate": "",
-            "endMonth": "",
+            "startMonthDate": "Mayo",
+            "endMonth": "Agosto",
             "position": "Desarrollador .NET",
             "positionDescription": "Conformé parte de un equipo de soporte y desarrollo de una aplicación para el negocio de \"Factoring y Confirming\", realizando la toma de requerimientos y adaptación de soluciones a necesidades específicas del cliente en Bogotá, Colombia. Mi trabajo destacó por la implementación eficiente de integraciones que optimizaron los procesos internos del banco."
         },
@@ -75,13 +75,13 @@
             "positionDescription": "Implementé integraciones para sistemas internos del banco utilizando Oracle 11g y SQL Server 2008. Desarrollé soluciones backend robustas mientras adquiría experiencia en la metodología \"Isban\" de Santander, enfocándome en la estabilidad y rendimiento del sistema."
         },
         "3": {
-            "startMonthDate": "Enero",
+            "startMonthDate": "Junio",
             "endMonth": "Noviembre",
             "position": "Desarrollador Fullstack .NET",
             "positionDescription": "Desarrollé y soporté sistemas intranet orientados al cliente, optimizando soluciones con Oracle 11g y SQL Server 2008. Implementé mejoras que aseguraron la calidad de entregables y cumplimiento de objetivos siguiendo metodologías ágiles Scrum."
         },
         "4": {
-            "startMonthDate": "Enero",
+            "startMonthDate": "Junio",
             "endMonth": "Abril",
             "position": "Desarrollador Fullstack .NET Senior",
             "positionDescription": "Conformé parte del equipo de desarrollo y mantenimiento de sistemas de gestión académica \"Omega\" con .NET Framework, React y SQL Server. Diseñé e implementé lógica de negocio compleja basada en requerimientos personalizados del cliente, bajo metodologías ágiles (Scrum) y en cascada. Mejoré la experiencia de usuario creando interfaces modernas y eficientes que optimizaron el uso de los sistemas académicos."
@@ -94,7 +94,7 @@
         },
         "6": {
             "startMonthDate": "Marzo",
-            "endMonth": "Presente",
+            "endMonth": "Actualidad",
             "position": "Desarrollador Backend .NET Senior",
             "positionDescription": "En mi rol como Desarrollador Backend .NET Senior, he diseñado y desarrollado microservicios escalables utilizando .NET Framework 4.8, optimizando significativamente el rendimiento del sistema y mejorando la eficiencia de despliegue mediante la implementación de pipelines CI/CD. Uso de herramientas avanzadas como Azure Repos y Gitlab para control de versiones y Jira para la gestión de tareas."
         }

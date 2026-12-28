@@ -63,8 +63,8 @@
     "experience": {
         "entries": {
         "1": {
-            "startMonthDate": "",
-            "endMonth": "",
+            "startMonthDate": "May",
+            "endMonth": "August",
             "position": "Backend .NET Developer",
             "positionDescription": "I was part of a support and development team for an application related to the \"Factoring and Confirming\" business, gathering requirements and adapting solutions to meet specific client needs in Bogotá, Colombia. My work stood out for efficiently implementing integrations that optimized the bank's internal processes."
         },
@@ -75,13 +75,13 @@
             "positionDescription": "I implemented integrations for the bank's internal systems using Oracle 11g and SQL Server 2008. I developed robust backend solutions while gaining experience with Santander's \"Isban\" methodology, focusing on system stability and performance."
         },
         "3": {
-            "startMonthDate": "January",
+            "startMonthDate": "June",
             "endMonth": "November",
             "position": "Fullstack .NET Developer",
             "positionDescription": "I developed and supported client-oriented intranet systems, optimizing solutions with Oracle 11g and SQL Server 2008. I implemented improvements ensuring deliverable quality and meeting objectives by following agile Scrum methodologies."
         },
         "4": {
-            "startMonthDate": "January",
+            "startMonthDate": "June",
             "endMonth": "April",
             "position": "Senior Fullstack .NET Developer",
             "positionDescription": "I was part of a development and maintenance team for academic management systems \"Omega\" using .NET Framework, React, and SQL Server. I designed and implemented complex business logic based on customized client requirements under agile (Scrum) and waterfall methodologies. I enhanced user experience by creating modern and efficient interfaces that optimized the use of academic systems."
