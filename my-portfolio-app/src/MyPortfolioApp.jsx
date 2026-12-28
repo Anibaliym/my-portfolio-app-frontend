@@ -15,6 +15,7 @@ const linkedIn = 'https://www.linkedin.com/in/anibal-ya%C3%B1ez-moraga-568b67113
 export const MyPortfolioApp = () => {
     const { t } = useTranslation();
     const { pathname } = useLocation();
+    // Recordar solo la última ruta evita duplicados en StrictMode y permite contar visitas de regreso.
     const lastPath = useRef(null);
 
     useEffect(() => {
@@ -23,6 +24,7 @@ export const MyPortfolioApp = () => {
         
         lastPath.current = pathname;
         
+        // La raíz redirige a /about. Solo se cuenta la página de destino.
         if (pathname !== '/') 
             trackEvent('page_view');
         
@@ -42,6 +44,7 @@ export const MyPortfolioApp = () => {
                 <MenuBar />
                 <div className="profile-footer">
                     <span>{t('design.builtWith')}</span>
+                    {/* Los enlaces se abren sin esperar la respuesta de EventTracking. */}
                     <div className="social-icons">
                         <a onClick={() => trackEvent('linkedin_click')} href={linkedIn} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><Linkedin size={20} /></a>
                         <a onClick={() => trackEvent('github_click')} href="https://github.com/Anibaliym" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><Github size={20} /></a>

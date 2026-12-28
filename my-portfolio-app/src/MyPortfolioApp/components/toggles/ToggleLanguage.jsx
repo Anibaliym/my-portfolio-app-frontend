@@ -11,6 +11,7 @@ export const ToggleLanguage = () =>
 
         await i18n.changeLanguage(language);
         
+        // Solo contamos cambios manuales confirmados por i18next. El servicio lee el nuevo idioma del HTML.
         if (previousLanguage !== language && i18n.resolvedLanguage === language) 
             trackEvent('language_change', { previousLanguage });
     };

@@ -25,6 +25,7 @@ const ProjectAccordion = ({ title, children }) => {
 
 export const ProyectsPage = () => {
     const { t } = useTranslation();
+    // La referencia evita duplicados en StrictMode y se reinicia al volver a montar la página.
     const viewed = useRef(false);
 
     useEffect(() => {

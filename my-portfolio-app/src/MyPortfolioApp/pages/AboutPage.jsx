@@ -33,6 +33,7 @@ export const AboutPage = () => {
                 ))}
             </div>
             <div className="experience-highlight"><strong>10+</strong><span>{t('design.yearsExperience')}</span></div>
+            {/* El evento mide el clic en el CV, sin asumir que el PDF se descargó. */}
             <a className="resume-link" href={resumeUrl} onClick={() => trackEvent('resume_click')} target="_blank" rel="noopener noreferrer">
                 {t('design.resume')}<ArrowUpRight size={17} aria-hidden="true" />
                 <span className="resume-format">PDF</span>
