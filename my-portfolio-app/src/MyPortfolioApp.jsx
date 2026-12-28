@@ -1,3 +1,5 @@
+import { trackEvent } from './MyPortfolioApp/services/eventTrackingService';
+import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Github, Linkedin } from 'lucide-react';
 import { AboutPage } from './MyPortfolioApp/pages/AboutPage';
@@ -13,6 +15,18 @@ const linkedIn = 'https://www.linkedin.com/in/anibal-ya%C3%B1ez-moraga-568b67113
 export const MyPortfolioApp = () => {
     const { t } = useTranslation();
     const { pathname } = useLocation();
+    const lastPath = useRef(null);
+
+    useEffect(() => {
+        if (lastPath.current === pathname) 
+            return;
+        
+        lastPath.current = pathname;
+        
+        if (pathname !== '/') 
+            trackEvent('page_view');
+        
+    }, [pathname]);
 
     return (
         <div className="principal-container">
@@ -29,8 +43,8 @@ export const MyPortfolioApp = () => {
                 <div className="profile-footer">
                     <span>{t('design.builtWith')}</span>
                     <div className="social-icons">
-                        <a href={linkedIn} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><Linkedin size={20} /></a>
-                        <a href="https://github.com/Anibaliym" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><Github size={20} /></a>
+                        <a onClick={() => trackEvent('linkedin_click')} href={linkedIn} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><Linkedin size={20} /></a>
+                        <a onClick={() => trackEvent('github_click')} href="https://github.com/Anibaliym" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><Github size={20} /></a>
                     </div>
                 </div>
             </aside>

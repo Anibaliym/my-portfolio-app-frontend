@@ -1,3 +1,4 @@
+import { trackEvent } from '../services/eventTrackingService';
 import { useTranslation } from 'react-i18next';
 import { Braces, Layers, Database, ArrowUpRight } from 'lucide-react';
 
@@ -32,7 +33,7 @@ export const AboutPage = () => {
                 ))}
             </div>
             <div className="experience-highlight"><strong>10+</strong><span>{t('design.yearsExperience')}</span></div>
-            <a className="resume-link" href={resumeUrl} target="_blank" rel="noopener noreferrer">
+            <a className="resume-link" href={resumeUrl} onClick={() => trackEvent('resume_click')} target="_blank" rel="noopener noreferrer">
                 {t('design.resume')}<ArrowUpRight size={17} aria-hidden="true" />
                 <span className="resume-format">PDF</span>
             </a>
