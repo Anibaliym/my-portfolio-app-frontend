@@ -101,7 +101,8 @@ export async function trackEvent(eventType: string, metadata: EventMetadata = {}
             credentials: 'omit',
             // Evita enviar la URL actual en la cabecera Referer, independiente del hostname del JSON.
             referrerPolicy: 'no-referrer',
-            signal: AbortSignal.timeout(5000),
+            // Render puede tardar más de 50 segundos en reactivar la API.
+            signal: AbortSignal.timeout(import.meta.env.PROD ? 60_000 : 5_000),
         });
         // El éxito devuelve 204 sin cuerpo. Los errores HTTP tampoco generan reintentos.
     } 
