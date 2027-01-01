@@ -17,7 +17,10 @@ const syncLanguage = (language) =>
     const code = language === 'es' ? 'es' : 'en';
 
     document.documentElement.lang = code;
-    document.title = `Anibal Yañez | ${i18n.t('profile.role')}`;
+    const description = i18n.t('seo.description', { lng: code });
+    document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]')
+        .forEach(meta => { meta.content = description; });
+    document.querySelector('meta[property="og:locale"]').content = code === 'es' ? 'es_CL' : 'en_US';
     document.body.classList.toggle('language-en', code === 'en');
     document.body.classList.toggle('language-es', code === 'es');
 

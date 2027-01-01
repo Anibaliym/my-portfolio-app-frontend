@@ -1,7 +1,10 @@
 {
     "profile": {
-        "role": "Fullstack Developer",
-        "description": "I create innovative and efficient digital experiences using modern .NET and Frontend technologies."
+        "role": "Senior .NET Developer | Backend & Full Stack",
+        "available": "Open to new opportunities."
+    },
+    "seo": {
+        "description": "Senior .NET Developer with over 10 years of professional experience, specializing in C#, ASP.NET Core, React, TypeScript, RESTful APIs, and microservices. Based in Santiago, Chile."
     },
     "menu": {
         "about": "About Me",
@@ -41,13 +44,13 @@
         ]
     },
     "projects": {
-        "title": "MY ACCOUNT",
+        "title": "Wallet Track App",
         "functionalTitle": "Functional Description:",
-        "functionalDescription": "My Account App is an intuitive platform designed to simplify the management and supervision of personal finances in a clear and efficient way. It provides detailed control of income, expenses, and monthly and annual balances, allowing users to keep precise track of their financial situation. The application offers a dynamic dashboard with interactive charts and customization options tailored to each user’s specific needs.",
+        "functionalDescription": "Wallet Track App is an intuitive platform designed to simplify the management and supervision of personal finances in a clear and efficient way. It provides detailed control of income, expenses, and monthly and annual balances, allowing users to keep precise track of their financial situation. The application offers a dynamic dashboard with interactive charts and customization options tailored to each user’s specific needs.",
         "technicalTitle": "Technical Description:",
         "technicalDescription": "The application is developed using <highlight>React</highlight> for the frontend, providing a modern and dynamic interface, while the backend is implemented with <highlight>.NET Core 8</highlight>, ensuring robust and scalable performance. Data is efficiently stored in a <highlight>PostgreSQL</highlight> database, guaranteeing secure, reliable management and readiness for scaling at any time.",
         "toolsTitle": "Tools and Languages Used:",
-        "explore": "Start Exploring My Account",
+        "explore": "Start Exploring Wallet Track",
         "gallery": "Mi Cuenta screenshots",
         "category": "Personal finance · Web application",
         "demo": "Live demo",
@@ -61,42 +64,43 @@
         }
     },
     "experience": {
+        "client": "Client",
         "entries": {
         "1": {
-            "startMonthDate": "",
-            "endMonth": "",
-            "position": "Backend .NET Developer",
-            "positionDescription": "I was part of a support and development team for an application related to the \"Factoring and Confirming\" business, gathering requirements and adapting solutions to meet specific client needs in Bogotá, Colombia. My work stood out for efficiently implementing integrations that optimized the bank's internal processes."
+            "startMonthDate": "May",
+            "endMonth": "August",
+            "position": ".NET Full Stack Developer",
+            "positionDescription": "Developed and supported factoring and confirming applications for a client in Bogotá, Colombia. Analyzed business requirements and implemented system integrations to optimize internal banking processes."
         },
         "2": {
             "startMonthDate": "August",
             "endMonth": "December",
-            "position": "Backend .NET Developer",
-            "positionDescription": "I implemented integrations for the bank's internal systems using Oracle 11g and SQL Server 2008. I developed robust backend solutions while gaining experience with Santander's \"Isban\" methodology, focusing on system stability and performance."
+            "position": ".NET Full Stack Developer",
+            "positionDescription": "Developed and implemented banking system integrations using Oracle 11g and SQL Server 2008. Built backend solutions focused on system stability and performance, following Banco Santander's Isban methodology."
         },
         "3": {
-            "startMonthDate": "January",
+            "startMonthDate": "June",
             "endMonth": "November",
-            "position": "Fullstack .NET Developer",
-            "positionDescription": "I developed and supported client-oriented intranet systems, optimizing solutions with Oracle 11g and SQL Server 2008. I implemented improvements ensuring deliverable quality and meeting objectives by following agile Scrum methodologies."
+            "position": "Full Stack Developer",
+            "positionDescription": "Developed and maintained intranet systems using Oracle 11g and SQL Server 2008. Implemented functional and technical improvements within a Scrum development environment."
         },
         "4": {
-            "startMonthDate": "January",
+            "startMonthDate": "June",
             "endMonth": "April",
-            "position": "Senior Fullstack .NET Developer",
-            "positionDescription": "I was part of a development and maintenance team for academic management systems \"Omega\" using .NET Framework, React, and SQL Server. I designed and implemented complex business logic based on customized client requirements under agile (Scrum) and waterfall methodologies. I enhanced user experience by creating modern and efficient interfaces that optimized the use of academic systems."
+            "position": ".NET Full Stack Developer",
+            "positionDescription": "Developed and maintained the Omega academic management system using .NET Framework, React, and SQL Server. Designed and implemented business logic and user interfaces based on functional requirements. Participated in projects using Scrum and Waterfall methodologies."
         },
         "5": {
             "startMonthDate": "June",
             "endMonth": "February",
-            "position": "Senior Fullstack .NET Developer",
-            "positionDescription": "I developed and implemented microservices using Domain-Driven Design (DDD) architecture with .NET Core 7, improving system scalability. I worked with SQL, PostgreSQL, and MySQL databases, ensuring optimal performance. I used collaboration tools like Bitbucket and Zoho Projects for project management."
+            "position": ".NET Backend Developer",
+            "positionDescription": "Developed and implemented microservices using .NET 7 and Domain-Driven Design (DDD), focusing on system scalability. Managed SQL, PostgreSQL, and MySQL databases. Used Bitbucket and Zoho Projects for version control and collaborative project management."
         },
         "6": {
             "startMonthDate": "March",
             "endMonth": "Present",
-            "position": "Senior Backend .NET Developer",
-            "positionDescription": "As a Senior Backend .NET Developer, I have designed and developed scalable microservices using .NET Framework 4.8, significantly optimizing system performance and improving deployment efficiency through the implementation of CI/CD pipelines. I use advanced tools like Azure Repos for version control and Jira for task management."
+            "position": "Senior .NET Backend Developer",
+            "positionDescription": "Designed and developed scalable microservices using C# and .NET Framework 4.8. Optimized system performance and deployment processes through CI/CD pipelines. Used Git and Azure Repos for version control and Jira for task management."
         }
         },
         "technologies": {
@@ -113,20 +117,23 @@
     },
     "design": {
         "profileLabel": "PORTFOLIO / SENIOR FULLSTACK",
-        "heroDescription": "I build digital solutions with .NET and React. From the backend to the details that make an interface easy to use.",
+        "heroDescription": "I build scalable enterprise solutions using .NET, C#, React, and TypeScript. Over 10 years of experience turning business needs into software solutions.",
         "viewProjects": "View projects",
         "contact": "Get in touch",
         "builtWith": "Code, care and curiosity.",
-        "aboutTitle": "Solid foundations. Simple experiences.",
-        "aboutIntro": "I care about what makes a great digital experience. And how to build it well.",
-        "aboutParagraph1": "I am a Senior Fullstack Developer with over 10 years of experience. My specialty is the .NET ecosystem: enterprise applications, APIs and microservices that meet real needs.",
-        "aboutParagraph2": "I combine architecture, clean code and SQL database experience to build maintainable solutions. On the frontend, I work with React to bring that technical foundation closer to people.",
-        "aboutParagraph3": "I have worked in banking, education and agile teams. I enjoy learning, solving problems and turning complex requirements into clear, useful products.",
-        "backend": "Robust backends and enterprise applications.",
-        "frontend": "Clear, modern interfaces that are easy to use.",
-        "architecture": "Microservices and code designed to evolve.",
+        "aboutTitle": "Robust solutions. Simple experiences.",
+        "aboutIntro": "I'm a Senior Software Developer with over 10 years of professional experience, specializing in the .NET ecosystem and full-stack development.",
+        "aboutParagraph1": "My experience includes designing and developing enterprise applications, RESTful APIs, microservices, and system integrations across the banking, financial services, and education sectors.",
+        "aboutParagraph2": "I combine software architecture, clean code, and relational databases to build scalable, maintainable, and efficient solutions. On the frontend, I work with React and TypeScript to create modern, intuitive, and functional interfaces.",
+        "aboutParagraph3": "I enjoy solving complex problems, understanding business needs, and turning requirements into technology solutions that deliver value.",
+        "backendTitle": ".NET Backend",
+        "backend": "C#, ASP.NET Core, .NET, and enterprise applications.",
+        "frontendTitle": "Frontend",
+        "frontend": "React, TypeScript, and modern, functional user interfaces.",
+        "architectureTitle": "Architecture",
+        "architecture": "Microservices, RESTful APIs, DDD, and Clean Architecture.",
         "yearsExperience": "years building software solutions",
-        "experienceTitle": "A career in the making.",
+        "experienceTitle": "A decade of building software solutions.",
         "projectsTitle": "Ideas turned into products.",
         "projectsIntro": "A look at the software I build, from the user experience to the architecture.",
         "projectCategory": "WEB APPLICATION / PERSONAL FINANCE",

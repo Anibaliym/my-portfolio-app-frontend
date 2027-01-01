@@ -1,4 +1,5 @@
-import { useId, useState } from 'react';
+import { trackEvent } from '../services/eventTrackingService';
+import { useEffect, useId, useRef, useState } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
 import { ArrowUpRight, Wallet, BarChart3, SlidersHorizontal, ChevronDown } from 'lucide-react';
 import { CarouselProyectMyAccount } from '../components/carousel/CarouselProyectMyAccount';
@@ -24,6 +25,17 @@ const ProjectAccordion = ({ title, children }) => {
 
 export const ProyectsPage = () => {
     const { t } = useTranslation();
+    // La referencia evita duplicados en StrictMode y se reinicia al volver a montar la página.
+    const viewed = useRef(false);
+
+    useEffect(() => {
+        if (viewed.current) 
+            return;
+        
+        viewed.current = true;
+        trackEvent('project_view', { projectId: 'my-account' });
+    }, []);
+
     const features = [
         { icon: <Wallet size={18} />, key: 'tracking' },
         { icon: <BarChart3 size={18} />, key: 'balances' },

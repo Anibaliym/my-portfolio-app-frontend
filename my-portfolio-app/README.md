@@ -35,3 +35,55 @@ y [componente Trans](https://react.i18next.com/latest/trans-component).
 ### Enlace al CV
 
 Los CV se incluyen desde `src/assets/docs` en formato PDF. El enlace de “Acerca de mí” abre la versión española o inglesa según el idioma activo en una pestaña nueva. Los Word originales se conservan como documentos editables. Vite empaqueta ambos PDF en el build.
+
+## EventTracking
+
+El portafolio registra navegación e interacciones mediante `POST /api/events`. El servicio es opcional y no requiere claves.
+
+### Desarrollo
+
+Con la API en ejecución, instala las dependencias con `npm ci`. Copia las siguientes variables de `.env.example` en `.env.development.local` para limitar la configuración al desarrollo. Vite también admite `.env.local`, que se carga en todos los modos.
+
+```dotenv
+VITE_EVENT_TRACKING_API_URL=http://localhost:5210
+VITE_EVENT_TRACKING_APPLICATION_CODE=portfolio
+VITE_EVENT_TRACKING_ENABLED=true
+```
+
+Ejecuta `npm run dev` y abre `http://localhost:5173`. Reinicia Vite después de editar las variables. Solo el valor exacto `true` activa el envío y se requieren URL y código. Usa `false` para desactivarlo.
+
+En DevTools → Red, filtra por `events` y revisa los POST. Cada éxito devuelve 204 sin cuerpo. El preflight OPTIONS es independiente. Comprueba estas acciones con StrictMode activo.
+
+| Evento | Cuándo se envía |
+| --- | --- |
+| page_view | Al entrar y cambiar de pathname, incluido volver atrás. La raíz redirige a /about. Cambiar solo la consulta o el fragmento no cuenta. |
+| project_view | Al mostrar el proyecto en /proyects, una vez por visita, con projectId igual a my-account. |
+| resume_click | Al pulsar el enlace al PDF en /about. |
+| linkedin_click | Al pulsar LinkedIn. |
+| github_click | Al pulsar GitHub. |
+| language_change | Al seleccionar otro idioma, con language y previousLanguage. |
+
+Ejemplo de cuerpo enviado al visitar /about
+
+```json
+{
+  "applicationCode": "portfolio",
+  "eventType": "page_view",
+  "path": "/about",
+  "referrer": "example.org",
+  "deviceType": "desktop",
+  "browser": "Chrome",
+  "operatingSystem": "macOS",
+  "metadata": { "language": "en" }
+}
+```
+
+Bloquea la URL de la API en DevTools y comprueba que puedes navegar, abrir enlaces y cambiar el idioma. El servicio ignora errores, limita la espera a cinco segundos y no reintenta. Ejecuta `npm run typecheck` para el código TypeScript, `npm run lint` para JS/JSX y `npm run build` para compilar.
+
+### Producción y privacidad
+
+Antes de compilar, define las tres variables en el entorno de compilación o en `.env.production`. Usa la URL base HTTPS pública sin /api/events. Vite incorpora los valores al paquete y cualquier cambio requiere recompilar. Nunca guardes secretos en variables VITE_.
+
+La API debe admitir el origen exacto del frontend (en desarrollo, `http://localhost:5173`), el método POST y la cabecera Content-Type en el preflight. Si cambia el puerto, cambia el origen.
+
+Se envía el pathname sin consulta ni fragmento y solo el hostname de procedencia cuando está disponible. Evita datos personales en rutas y metadatos. La clasificación del dispositivo es aproximada. El JSON no incluye el User-Agent completo, identificadores persistentes ni sesión. El navegador puede enviar sus cabeceras HTTP habituales. El backend obtiene la IP y la fecha.
